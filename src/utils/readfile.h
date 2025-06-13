@@ -1,0 +1,9 @@
+#ifndef READFILE_H
+#define READFILE_H
+
+#define FILE_EXTENSION ".scat"
+
+#define MAX_FILE_LENGTH 0x0FFFFFFFUL
+#define MAX_FILE_NAME_LENGTH 256
+
+#endif
