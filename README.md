@@ -1,14 +1,5 @@
 # Stacat Version 1.0.0
 
-## Languages 语言
-Select your Language below | Wähle deine Sprache | __你的语言了。
-
-|Language|Accuracy|
-|-----------|-----|
-|[English]()|100% |
-|[Deutsch]()|100% |
-|[中文]()    |90%  |
-
 ## About the Project
 This project was firstly made together with a friend from university. We used to make it one year ago, but we never managed to finish it.
 
